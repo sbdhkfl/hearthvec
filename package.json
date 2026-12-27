@@ -1,0 +1,40 @@
+{
+  "name": "hearthvec",
+  "version": "1.0.0",
+  "description": "Local-first hybrid vector search: cosine/dot vectors, int8 quantization, BM25 keyword ranking, metadata filters, MMR and JSON persistence.",
+  "type": "module",
+  "bin": {
+    "hearthvec": "bin/hearthvec.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/hearthvec.js --help"
+  },
+  "keywords": [
+    "vector-search",
+    "faiss",
+    "rag",
+    "bm25",
+    "hybrid-search",
+    "embeddings",
+    "quantization",
+    "mmr",
+    "local-first",
+    "hearthvec"
+  ],
+  "author": "sbdhkfl",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
